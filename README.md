@@ -1,6 +1,12 @@
 # Blogicum — Social Network for Personal Diaries
 
 <!-- TECH_STACK:START layout="inline" -->
+<p>
+  <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
+  <a href="https://github.com/briliov?tab=repositories&topic=django"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/django.svg" alt="DJANGO" vspace="4" hspace="3"></a>
+  <a href="https://github.com/briliov?tab=repositories&topic=sqlite"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/sqlite.svg" alt="SQLITE" vspace="4" hspace="3"></a>
+  <a href="https://github.com/briliov?tab=repositories&topic=bootstrap"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/bootstrap.svg" alt="BOOTSTRAP" vspace="4" hspace="3"></a>
+</p>
 <!-- TECH_STACK:END -->
 
 This repository combines projects developed as part of the Yandex Practicum curriculum. **Blogicum** is a web platform where users can share their thoughts, create personal pages, and organize publications into thematic categories.
